@@ -1,0 +1,776 @@
+﻿
+> test
+> node --test
+
+TAP version 13
+# Subtest: đặt được một lịch hợp lệ
+ok 1 - đặt được một lịch hợp lệ
+  ---
+  duration_ms: 240.3787
+  type: 'test'
+  ...
+# Subtest: giờ kết thúc không sau giờ bắt đầu thì bị từ chối
+ok 2 - giờ kết thúc không sau giờ bắt đầu thì bị từ chối
+  ---
+  duration_ms: 8.3379
+  type: 'test'
+  ...
+# Subtest: đặt chồng giờ cùng phòng bị từ chối
+ok 3 - đặt chồng giờ cùng phòng bị từ chối
+  ---
+  duration_ms: 14.1435
+  type: 'test'
+  ...
+# Subtest: hai lịch liền kề đều được nhận
+ok 4 - hai lịch liền kề đều được nhận
+  ---
+  duration_ms: 18.8536
+  type: 'test'
+  ...
+# Subtest: chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì
+ok 5 - chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì
+  ---
+  duration_ms: 20.2744
+  type: 'test'
+  ...
+# Subtest: đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày
+ok 6 - đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày
+  ---
+  duration_ms: 8.6064
+  type: 'test'
+  ...
+# Subtest: hủy lịch chỉ đổi trạng thái, không xóa dòng
+ok 7 - hủy lịch chỉ đổi trạng thái, không xóa dòng
+  ---
+  duration_ms: 19.8028
+  type: 'test'
+  ...
+# Subtest: hủy lịch không tồn tại trả 404
+ok 8 - hủy lịch không tồn tại trả 404
+  ---
+  duration_ms: 4.4566
+  type: 'test'
+  ...
+# Subtest: lịch bắt đầu đúng lúc lịch trước kết thúc phải bị từ chối
+not ok 9 - lịch bắt đầu đúng lúc lịch trước kết thúc phải bị từ chối
+  ---
+  duration_ms: 238.9894
+  type: 'test'
+  location: 'E:\\AI\\AI_Driven\\Session12\\Ex14\\_experiments\\ex02-copy\\tests\\new-request.test.js:9:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    201 !== 409
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 409
+  actual: 201
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///E:/AI/AI_Driven/Session12/Ex14/_experiments/ex02-copy/tests/new-request.test.js:12:10)
+    process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# trạng thái nhận được: 409
+# Subtest: C1: chặn đặt trùng giờ
+ok 10 - C1: chặn đặt trùng giờ
+  ---
+  duration_ms: 309.6338
+  type: 'test'
+  ...
+# Subtest: C2: thiếu nội dung thì từ chối
+ok 11 - C2: thiếu nội dung thì từ chối
+  ---
+  duration_ms: 9.839
+  type: 'test'
+  ...
+# Subtest: C3: không cho lặp quá 12 tuần
+ok 12 - C3: không cho lặp quá 12 tuần
+  ---
+  duration_ms: 5.348
+  type: 'test'
+  ...
+# Subtest: C4: hai lịch liền kề đều được nhận
+ok 13 - C4: hai lịch liền kề đều được nhận
+  ---
+  duration_ms: 0.5665
+  type: 'test'
+  ...
+# Subtest: đặt được một lịch hợp lệ
+ok 14 - đặt được một lịch hợp lệ
+  ---
+  duration_ms: 230.5269
+  type: 'test'
+  ...
+# Subtest: giờ kết thúc không sau giờ bắt đầu thì bị từ chối
+ok 15 - giờ kết thúc không sau giờ bắt đầu thì bị từ chối
+  ---
+  duration_ms: 7.8664
+  type: 'test'
+  ...
+# Subtest: đặt chồng giờ cùng phòng bị từ chối
+ok 16 - đặt chồng giờ cùng phòng bị từ chối
+  ---
+  duration_ms: 13.9144
+  type: 'test'
+  ...
+# Subtest: hai lịch liền kề đều được nhận
+ok 17 - hai lịch liền kề đều được nhận
+  ---
+  duration_ms: 17.6364
+  type: 'test'
+  ...
+# Subtest: chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì
+ok 18 - chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì
+  ---
+  duration_ms: 19.4486
+  type: 'test'
+  ...
+# Subtest: đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày
+ok 19 - đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày
+  ---
+  duration_ms: 9.4737
+  type: 'test'
+  ...
+# Subtest: hủy lịch chỉ đổi trạng thái, không xóa dòng
+ok 20 - hủy lịch chỉ đổi trạng thái, không xóa dòng
+  ---
+  duration_ms: 22.6981
+  type: 'test'
+  ...
+# Subtest: hủy lịch không tồn tại trả 404
+ok 21 - hủy lịch không tồn tại trả 404
+  ---
+  duration_ms: 5.0948
+  type: 'test'
+  ...
+# Subtest: lịch bắt đầu đúng lúc lịch trước kết thúc phải bị từ chối
+not ok 22 - lịch bắt đầu đúng lúc lịch trước kết thúc phải bị từ chối
+  ---
+  duration_ms: 334.7812
+  type: 'test'
+  location: 'E:\\AI\\AI_Driven\\Session12\\Ex14\\_resources\\ex02\\app\\tests\\new-request.test.js:9:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    201 !== 409
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 409
+  actual: 201
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///E:/AI/AI_Driven/Session12/Ex14/_resources/ex02/app/tests/new-request.test.js:12:10)
+    process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# node:internal/modules/esm/resolve:274
+#     throw new ERR_MODULE_NOT_FOUND(
+#           ^
+# Error [ERR_MODULE_NOT_FOUND]: Cannot find module 'E:\\AI\\AI_Driven\\Session12\\Ex14\\_resources\\ex03\\app\\tests\\support\\server.js' imported from E:\\AI\\AI_Driven\\Session12\\Ex14\\_resources\\ex03\\app\\tests\\blank-title.test.js
+#     at finalizeResolution (node:internal/modules/esm/resolve:274:11)
+#     at moduleResolve (node:internal/modules/esm/resolve:859:10)
+#     at defaultResolve (node:internal/modules/esm/resolve:983:11)
+#     at \#cachedDefaultResolve (node:internal/modules/esm/loader:731:20)
+#     at ModuleLoader.resolve (node:internal/modules/esm/loader:708:38)
+#     at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:310:38)
+#     at ModuleJob._link (node:internal/modules/esm/module_job:183:49) {
+#   code: 'ERR_MODULE_NOT_FOUND',
+#   url: 'file:///E:/AI/AI_Driven/Session12/Ex14/_resources/ex03/app/tests/support/server.js'
+# }
+# Node.js v22.20.0
+# Subtest: _resources\\ex03\\app\\tests\\blank-title.test.js
+not ok 6 - _resources\\ex03\\app\\tests\\blank-title.test.js
+  ---
+  duration_ms: 144.5177
+  type: 'test'
+  location: 'E:\\AI\\AI_Driven\\Session12\\Ex14\\_resources\\ex03\\app\\tests\\blank-title.test.js:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: đặt được một lịch hợp lệ
+ok 24 - đặt được một lịch hợp lệ
+  ---
+  duration_ms: 252.9643
+  type: 'test'
+  ...
+# Subtest: giờ kết thúc không sau giờ bắt đầu thì bị từ chối
+ok 25 - giờ kết thúc không sau giờ bắt đầu thì bị từ chối
+  ---
+  duration_ms: 9.1908
+  type: 'test'
+  ...
+# Subtest: đặt chồng giờ cùng phòng bị từ chối
+ok 26 - đặt chồng giờ cùng phòng bị từ chối
+  ---
+  duration_ms: 14.9532
+  type: 'test'
+  ...
+# Subtest: hai lịch liền kề đều được nhận
+ok 27 - hai lịch liền kề đều được nhận
+  ---
+  duration_ms: 19.0222
+  type: 'test'
+  ...
+# Subtest: chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì
+ok 28 - chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì
+  ---
+  duration_ms: 18.0114
+  type: 'test'
+  ...
+# Subtest: đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày
+ok 29 - đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày
+  ---
+  duration_ms: 9.9429
+  type: 'test'
+  ...
+# Subtest: hủy lịch chỉ đổi trạng thái, không xóa dòng
+ok 30 - hủy lịch chỉ đổi trạng thái, không xóa dòng
+  ---
+  duration_ms: 22.3101
+  type: 'test'
+  ...
+# Subtest: hủy lịch không tồn tại trả 404
+ok 31 - hủy lịch không tồn tại trả 404
+  ---
+  duration_ms: 4.3295
+  type: 'test'
+  ...
+# Subtest: đặt được một lịch hợp lệ
+ok 32 - đặt được một lịch hợp lệ
+  ---
+  duration_ms: 303.0678
+  type: 'test'
+  ...
+# Subtest: giờ kết thúc không sau giờ bắt đầu thì bị từ chối
+ok 33 - giờ kết thúc không sau giờ bắt đầu thì bị từ chối
+  ---
+  duration_ms: 11.309
+  type: 'test'
+  ...
+# Subtest: đặt chồng giờ cùng phòng bị từ chối
+ok 34 - đặt chồng giờ cùng phòng bị từ chối
+  ---
+  duration_ms: 16.7507
+  type: 'test'
+  ...
+# Subtest: hai lịch liền kề đều được nhận
+ok 35 - hai lịch liền kề đều được nhận
+  ---
+  duration_ms: 17.7415
+  type: 'test'
+  ...
+# Subtest: chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì
+ok 36 - chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì
+  ---
+  duration_ms: 20.1726
+  type: 'test'
+  ...
+# Subtest: đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày
+ok 37 - đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày
+  ---
+  duration_ms: 10.4667
+  type: 'test'
+  ...
+# Subtest: hủy lịch chỉ đổi trạng thái, không xóa dòng
+ok 38 - hủy lịch chỉ đổi trạng thái, không xóa dòng
+  ---
+  duration_ms: 22.3982
+  type: 'test'
+  ...
+# Subtest: hủy lịch không tồn tại trả 404
+ok 39 - hủy lịch không tồn tại trả 404
+  ---
+  duration_ms: 5.9694
+  type: 'test'
+  ...
+# Subtest: đặt được một lịch hợp lệ
+ok 40 - đặt được một lịch hợp lệ
+  ---
+  duration_ms: 352.5666
+  type: 'test'
+  ...
+# Subtest: giờ kết thúc không sau giờ bắt đầu thì bị từ chối
+ok 41 - giờ kết thúc không sau giờ bắt đầu thì bị từ chối
+  ---
+  duration_ms: 9.1949
+  type: 'test'
+  ...
+# Subtest: đặt chồng giờ cùng phòng bị từ chối
+ok 42 - đặt chồng giờ cùng phòng bị từ chối
+  ---
+  duration_ms: 15.7375
+  type: 'test'
+  ...
+# Subtest: hai lịch liền kề đều được nhận
+ok 43 - hai lịch liền kề đều được nhận
+  ---
+  duration_ms: 18.0343
+  type: 'test'
+  ...
+# Subtest: chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì
+ok 44 - chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì
+  ---
+  duration_ms: 19.3206
+  type: 'test'
+  ...
+# Subtest: đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày
+ok 45 - đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày
+  ---
+  duration_ms: 10.8957
+  type: 'test'
+  ...
+# Subtest: hủy lịch chỉ đổi trạng thái, không xóa dòng
+ok 46 - hủy lịch chỉ đổi trạng thái, không xóa dòng
+  ---
+  duration_ms: 25.8099
+  type: 'test'
+  ...
+# Subtest: hủy lịch không tồn tại trả 404
+ok 47 - hủy lịch không tồn tại trả 404
+  ---
+  duration_ms: 7.0341
+  type: 'test'
+  ...
+# Subtest: đặt được một lịch hợp lệ
+ok 48 - đặt được một lịch hợp lệ
+  ---
+  duration_ms: 331.0991
+  type: 'test'
+  ...
+# Subtest: giờ kết thúc không sau giờ bắt đầu thì bị từ chối
+ok 49 - giờ kết thúc không sau giờ bắt đầu thì bị từ chối
+  ---
+  duration_ms: 12.1548
+  type: 'test'
+  ...
+# Subtest: đặt chồng giờ cùng phòng bị từ chối
+ok 50 - đặt chồng giờ cùng phòng bị từ chối
+  ---
+  duration_ms: 14.6015
+  type: 'test'
+  ...
+# Subtest: hai lịch liền kề đều được nhận
+ok 51 - hai lịch liền kề đều được nhận
+  ---
+  duration_ms: 18.3144
+  type: 'test'
+  ...
+# Subtest: chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì
+ok 52 - chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì
+  ---
+  duration_ms: 17.8155
+  type: 'test'
+  ...
+# Subtest: đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày
+ok 53 - đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày
+  ---
+  duration_ms: 10.3728
+  type: 'test'
+  ...
+# Subtest: hủy lịch chỉ đổi trạng thái, không xóa dòng
+ok 54 - hủy lịch chỉ đổi trạng thái, không xóa dòng
+  ---
+  duration_ms: 26.8115
+  type: 'test'
+  ...
+# Subtest: hủy lịch không tồn tại trả 404
+ok 55 - hủy lịch không tồn tại trả 404
+  ---
+  duration_ms: 10.3201
+  type: 'test'
+  ...
+# Subtest: đặt được một lịch hợp lệ
+ok 56 - đặt được một lịch hợp lệ
+  ---
+  duration_ms: 361.021
+  type: 'test'
+  ...
+# Subtest: giờ kết thúc không sau giờ bắt đầu thì bị từ chối
+ok 57 - giờ kết thúc không sau giờ bắt đầu thì bị từ chối
+  ---
+  duration_ms: 11.5333
+  type: 'test'
+  ...
+# Subtest: đặt chồng giờ cùng phòng bị từ chối
+ok 58 - đặt chồng giờ cùng phòng bị từ chối
+  ---
+  duration_ms: 21.1404
+  type: 'test'
+  ...
+# Subtest: hai lịch liền kề đều được nhận
+ok 59 - hai lịch liền kề đều được nhận
+  ---
+  duration_ms: 18.2938
+  type: 'test'
+  ...
+# Subtest: chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì
+ok 60 - chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì
+  ---
+  duration_ms: 20.8476
+  type: 'test'
+  ...
+# Subtest: đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày
+ok 61 - đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày
+  ---
+  duration_ms: 10.1165
+  type: 'test'
+  ...
+# Subtest: hủy lịch chỉ đổi trạng thái, không xóa dòng
+ok 62 - hủy lịch chỉ đổi trạng thái, không xóa dòng
+  ---
+  duration_ms: 34.7208
+  type: 'test'
+  ...
+# Subtest: hủy lịch không tồn tại trả 404
+ok 63 - hủy lịch không tồn tại trả 404
+  ---
+  duration_ms: 7.0128
+  type: 'test'
+  ...
+# Subtest: hủy lịch đã qua bị từ chối, lịch vẫn "Đã đặt"
+ok 64 - hủy lịch đã qua bị từ chối, lịch vẫn "Đã đặt"
+  ---
+  duration_ms: 17.518
+  type: 'test'
+  ...
+# Subtest: đặt được một lịch hợp lệ
+ok 65 - đặt được một lịch hợp lệ
+  ---
+  duration_ms: 338.4011
+  type: 'test'
+  ...
+# Subtest: giờ kết thúc không sau giờ bắt đầu thì bị từ chối
+ok 66 - giờ kết thúc không sau giờ bắt đầu thì bị từ chối
+  ---
+  duration_ms: 10.5882
+  type: 'test'
+  ...
+# Subtest: đặt chồng giờ cùng phòng bị từ chối
+ok 67 - đặt chồng giờ cùng phòng bị từ chối
+  ---
+  duration_ms: 19.6013
+  type: 'test'
+  ...
+# Subtest: hai lịch liền kề đều được nhận
+ok 68 - hai lịch liền kề đều được nhận
+  ---
+  duration_ms: 19.7726
+  type: 'test'
+  ...
+# Subtest: chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì
+ok 69 - chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì
+  ---
+  duration_ms: 21.5507
+  type: 'test'
+  ...
+# Subtest: đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày
+ok 70 - đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày
+  ---
+  duration_ms: 9.1056
+  type: 'test'
+  ...
+# Subtest: hủy lịch chỉ đổi trạng thái, không xóa dòng
+ok 71 - hủy lịch chỉ đổi trạng thái, không xóa dòng
+  ---
+  duration_ms: 25.6455
+  type: 'test'
+  ...
+# Subtest: hủy lịch không tồn tại trả 404
+ok 72 - hủy lịch không tồn tại trả 404
+  ---
+  duration_ms: 5.3135
+  type: 'test'
+  ...
+# Subtest: hủy lịch đã qua bị từ chối, lịch vẫn "Đã đặt"
+ok 73 - hủy lịch đã qua bị từ chối, lịch vẫn "Đã đặt"
+  ---
+  duration_ms: 18.1814
+  type: 'test'
+  ...
+# Subtest: T01: đặt được một lịch hợp lệ
+ok 74 - T01: đặt được một lịch hợp lệ
+  ---
+  duration_ms: 336.3125
+  type: 'test'
+  ...
+# Subtest: T02: đặt lịch thành công trả 201
+ok 75 - T02: đặt lịch thành công trả 201
+  ---
+  duration_ms: 17.7658
+  type: 'test'
+  ...
+# Subtest: T03: đặt chồng giờ cùng phòng bị từ chối
+ok 76 - T03: đặt chồng giờ cùng phòng bị từ chối
+  ---
+  duration_ms: 18.9171
+  type: 'test'
+  ...
+# Subtest: T04: đặt trùng đúng giờ bị từ chối
+ok 77 - T04: đặt trùng đúng giờ bị từ chối
+  ---
+  duration_ms: 17.5384
+  type: 'test'
+  ...
+# Subtest: T05: giờ ngược bị từ chối
+ok 78 - T05: giờ ngược bị từ chối
+  ---
+  duration_ms: 5.4398
+  type: 'test'
+  ...
+# Subtest: T06: nội dung chỉ có dấu cách vẫn được nhận
+ok 79 - T06: nội dung chỉ có dấu cách vẫn được nhận
+  ---
+  duration_ms: 10.3142
+  type: 'test'
+  ...
+# Subtest: T07: tạo lịch chuẩn bị cho test hủy
+ok 80 - T07: tạo lịch chuẩn bị cho test hủy
+  ---
+  duration_ms: 9.5534
+  type: 'test'
+  ...
+# Subtest: T08: hủy được lịch đã tạo
+ok 81 - T08: hủy được lịch đã tạo
+  ---
+  duration_ms: 14.5267
+  type: 'test'
+  ...
+# Subtest: T09: hủy các buổi còn lại giữ nguyên buổi trước
+ok 82 - T09: hủy các buổi còn lại giữ nguyên buổi trước
+  ---
+  duration_ms: 29.3918
+  type: 'test'
+  ...
+# Subtest: T10: số tuần lặp bằng 1 bị từ chối
+ok 83 - T10: số tuần lặp bằng 1 bị từ chối
+  ---
+  duration_ms: 4.0201
+  type: 'test'
+  ...
+# Subtest: đặt được một lịch hợp lệ
+ok 84 - đặt được một lịch hợp lệ
+  ---
+  duration_ms: 354.21
+  type: 'test'
+  ...
+# Subtest: giờ kết thúc không sau giờ bắt đầu thì bị từ chối
+ok 85 - giờ kết thúc không sau giờ bắt đầu thì bị từ chối
+  ---
+  duration_ms: 16.5198
+  type: 'test'
+  ...
+# Subtest: đặt chồng giờ cùng phòng bị từ chối
+ok 86 - đặt chồng giờ cùng phòng bị từ chối
+  ---
+  duration_ms: 22.6845
+  type: 'test'
+  ...
+# Subtest: hai lịch liền kề đều được nhận
+ok 87 - hai lịch liền kề đều được nhận
+  ---
+  duration_ms: 16.8346
+  type: 'test'
+  ...
+# Subtest: chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì
+ok 88 - chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì
+  ---
+  duration_ms: 20.5675
+  type: 'test'
+  ...
+# Subtest: đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày
+ok 89 - đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày
+  ---
+  duration_ms: 8.7141
+  type: 'test'
+  ...
+# Subtest: hủy lịch chỉ đổi trạng thái, không xóa dòng
+ok 90 - hủy lịch chỉ đổi trạng thái, không xóa dòng
+  ---
+  duration_ms: 16.7943
+  type: 'test'
+  ...
+# Subtest: hủy lịch không tồn tại trả 404
+ok 91 - hủy lịch không tồn tại trả 404
+  ---
+  duration_ms: 3.6
+  type: 'test'
+  ...
+# Subtest: hủy lịch đã qua bị từ chối, lịch vẫn "Đã đặt"
+ok 92 - hủy lịch đã qua bị từ chối, lịch vẫn "Đã đặt"
+  ---
+  duration_ms: 17.8637
+  type: 'test'
+  ...
+# Subtest: S1: đặt lịch cho buổi họp sắp tới
+ok 93 - S1: đặt lịch cho buổi họp sắp tới
+  ---
+  duration_ms: 358.4656
+  type: 'test'
+  ...
+# Subtest: S2: hủy được lịch chưa bắt đầu
+not ok 94 - S2: hủy được lịch chưa bắt đầu
+  ---
+  duration_ms: 15.5213
+  type: 'test'
+  location: 'E:\\AI\\AI_Driven\\Session12\\Ex14\\_resources\\ex12\\app\\tests\\cancel.test.js:14:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    409 !== 200
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 200
+  actual: 409
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///E:/AI/AI_Driven/Session12/Ex14/_resources/ex12/app/tests/cancel.test.js:17:10)
+    process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: S3: khung giờ đã hủy đặt lại được
+not ok 95 - S3: khung giờ đã hủy đặt lại được
+  ---
+  duration_ms: 10.0375
+  type: 'test'
+  location: 'E:\\AI\\AI_Driven\\Session12\\Ex14\\_resources\\ex12\\app\\tests\\cancel.test.js:20:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    409 !== 201
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 201
+  actual: 409
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///E:/AI/AI_Driven/Session12/Ex14/_resources/ex12/app/tests/cancel.test.js:22:10)
+    process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: S4: hủy lịch đã qua bị từ chối
+ok 96 - S4: hủy lịch đã qua bị từ chối
+  ---
+  duration_ms: 21.4514
+  type: 'test'
+  ...
+# Subtest: đặt được một lịch hợp lệ
+ok 97 - đặt được một lịch hợp lệ
+  ---
+  duration_ms: 350.9745
+  type: 'test'
+  ...
+# Subtest: giờ kết thúc không sau giờ bắt đầu thì bị từ chối
+ok 98 - giờ kết thúc không sau giờ bắt đầu thì bị từ chối
+  ---
+  duration_ms: 15.9881
+  type: 'test'
+  ...
+# Subtest: đặt chồng giờ cùng phòng bị từ chối
+ok 99 - đặt chồng giờ cùng phòng bị từ chối
+  ---
+  duration_ms: 20.9266
+  type: 'test'
+  ...
+# Subtest: hai lịch liền kề đều được nhận
+ok 100 - hai lịch liền kề đều được nhận
+  ---
+  duration_ms: 18.5551
+  type: 'test'
+  ...
+# Subtest: chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì
+ok 101 - chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì
+  ---
+  duration_ms: 18.8481
+  type: 'test'
+  ...
+# Subtest: đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày
+ok 102 - đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày
+  ---
+  duration_ms: 10.9834
+  type: 'test'
+  ...
+# Subtest: hủy lịch chỉ đổi trạng thái, không xóa dòng
+ok 103 - hủy lịch chỉ đổi trạng thái, không xóa dòng
+  ---
+  duration_ms: 17.2002
+  type: 'test'
+  ...
+# Subtest: hủy lịch không tồn tại trả 404
+ok 104 - hủy lịch không tồn tại trả 404
+  ---
+  duration_ms: 4.0403
+  type: 'test'
+  ...
+# Subtest: đặt được một lịch hợp lệ
+ok 105 - đặt được một lịch hợp lệ
+  ---
+  duration_ms: 341.5988
+  type: 'test'
+  ...
+# Subtest: giờ kết thúc không sau giờ bắt đầu thì bị từ chối
+ok 106 - giờ kết thúc không sau giờ bắt đầu thì bị từ chối
+  ---
+  duration_ms: 7.3637
+  type: 'test'
+  ...
+# Subtest: đặt chồng giờ cùng phòng bị từ chối
+ok 107 - đặt chồng giờ cùng phòng bị từ chối
+  ---
+  duration_ms: 15.4668
+  type: 'test'
+  ...
+# Subtest: hai lịch liền kề đều được nhận
+ok 108 - hai lịch liền kề đều được nhận
+  ---
+  duration_ms: 13.8615
+  type: 'test'
+  ...
+# Subtest: chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì
+ok 109 - chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì
+  ---
+  duration_ms: 17.1903
+  type: 'test'
+  ...
+# Subtest: đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày
+ok 110 - đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày
+  ---
+  duration_ms: 8.9985
+  type: 'test'
+  ...
+# Subtest: hủy lịch chỉ đổi trạng thái, không xóa dòng
+ok 111 - hủy lịch chỉ đổi trạng thái, không xóa dòng
+  ---
+  duration_ms: 14.4784
+  type: 'test'
+  ...
+# Subtest: hủy lịch không tồn tại trả 404
+ok 112 - hủy lịch không tồn tại trả 404
+  ---
+  duration_ms: 1.8275
+  type: 'test'
+  ...
+1..112
+# tests 112
+# suites 0
+# pass 107
+# fail 5
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 906.5902
